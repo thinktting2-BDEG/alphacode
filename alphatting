@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <title>띵띵이</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="card">
+    <img src="assets/character.png" alt="내 캐릭터">
+    <h1>띵띵이</h1>
+    <p>간지를 추구하는 인간</p>
+
+    <button>ABOUT</button>
+    <button>PROJECT</button>
+    <button>CONTACT</button>
+  </div>
+
+</body>
+</html>
